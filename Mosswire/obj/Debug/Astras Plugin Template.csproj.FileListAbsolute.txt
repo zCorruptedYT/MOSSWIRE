@@ -1,0 +1,10 @@
+C:\Users\cybor\Downloads\Astras-Plugin-Template-master\Astras-Plugin-Template-master\Astras Plugin Template\obj\Debug\Astras Plugin Template.csproj.AssemblyReference.cache
+C:\Users\cybor\Downloads\Astras-Plugin-Template-master\Astras-Plugin-Template-master\Astras Plugin Template\obj\Debug\Astras Plugin Template.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cybor\Downloads\Astras-Plugin-Template-master\Astras-Plugin-Template-master\Astras Plugin Template\obj\Debug\Astras Plugin Template.AssemblyInfoInputs.cache
+C:\Users\cybor\Downloads\Astras-Plugin-Template-master\Astras-Plugin-Template-master\Astras Plugin Template\obj\Debug\Astras Plugin Template.AssemblyInfo.cs
+C:\Users\cybor\Downloads\Astras-Plugin-Template-master\Astras-Plugin-Template-master\Astras Plugin Template\obj\Debug\Astras Plugin Template.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\BepInEx\plugins\MO\Astras Plugin Template.dll
+C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\BepInEx\plugins\MO\Astras Plugin Template.pdb
+C:\Users\cybor\Downloads\Astras-Plugin-Template-master\Astras-Plugin-Template-master\Astras Plugin Template\obj\Debug\Astras P.C8B3AE78.Up2Date
+C:\Users\cybor\Downloads\Astras-Plugin-Template-master\Astras-Plugin-Template-master\Astras Plugin Template\obj\Debug\Astras Plugin Template.dll
+C:\Users\cybor\Downloads\Astras-Plugin-Template-master\Astras-Plugin-Template-master\Astras Plugin Template\obj\Debug\Astras Plugin Template.pdb
